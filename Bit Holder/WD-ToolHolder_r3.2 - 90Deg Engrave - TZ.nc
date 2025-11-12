@@ -1,0 +1,30 @@
+( Made using CamBam - http://www.cambam.co.uk )
+( WD-ToolHolder_r3 10/9/2013 7:23:02 PM )
+( T6 : 0.25 )
+G20 G90 G64 G40
+G0 Z0.125
+( T6 : 0.25 )
+T6 M6
+( Engrave2 )
+G17
+M3 S16000
+G0 X1.0 Y1.0
+G0 Z0.0625
+G1 F10.0 Z-0.065
+G1 F55.0 X10.0
+G1 Y6.0
+G1 X1.0
+G1 Y1.0
+G1 F10.0 Z-0.115
+G1 F55.0 X10.0
+G1 Y6.0
+G1 X1.0
+G1 Y1.0
+G1 F10.0 Z-0.125
+G1 F55.0 X10.0
+G1 Y6.0
+G1 X1.0
+G1 Y1.0
+G0 Z0.125
+M5
+M30

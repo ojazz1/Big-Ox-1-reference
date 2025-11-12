@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CADFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Version="0.9.8.0" Name="WD-ToolHolder_r3" units="Inches">
+  <layers>
+    <layer name="0" color="255,255,255">
+      <ModificationCount>0</ModificationCount>
+      <objects>
+        <circle id="2" c="2,5,0" d="0.26">
+          <ModificationCount>123</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="3" c="2,5.5,0" d="0.13">
+          <ModificationCount>117</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="27" c="2,3.5,0" d="0.85000000000000142">
+          <ModificationCount>103</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="28" c="3,4,0" d="0.85000000000000142">
+          <ModificationCount>112</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="29" c="4,3.5,0" d="0.84999999999999443">
+          <ModificationCount>116</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="31" c="2,2,0" d="0.26">
+          <ModificationCount>104</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="32" c="2,2.5,0" d="0.13">
+          <ModificationCount>118</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="35" c="3,2,0" d="0.26">
+          <ModificationCount>101</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="36" c="3,2.5,0" d="0.13">
+          <ModificationCount>115</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="38" c="4,2,0" d="0.26">
+          <ModificationCount>102</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="39" c="4,2.5,0" d="0.13">
+          <ModificationCount>116</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="41" c="5,2.5,0" d="0.13">
+          <ModificationCount>118</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="43" c="6,2,0" d="0.26">
+          <ModificationCount>102</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="44" c="6,2.5,0" d="0.13">
+          <ModificationCount>116</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="46" c="7,2,0" d="0.26">
+          <ModificationCount>108</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="47" c="7,2.5,0" d="0.13">
+          <ModificationCount>122</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="49" c="8,2,0" d="0.26">
+          <ModificationCount>105</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="50" c="8,2.5,0" d="0.13">
+          <ModificationCount>119</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="52" c="9,2,0" d="0.26">
+          <ModificationCount>101</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="53" c="9,2.5,0" d="0.13">
+          <ModificationCount>115</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="81" c="5,2,0" d="0.26">
+          <ModificationCount>104</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <pline id="510" Closed="true">
+          <ModificationCount>110</ModificationCount>
+          <mat m="Identity" />
+          <pts>
+            <p>9.5,3,0</p>
+            <p>9.5,4.5,0</p>
+            <p>5,4.5,0</p>
+            <p>5,3,0</p>
+          </pts>
+        </pline>
+        <pline id="511" Closed="true">
+          <ModificationCount>80</ModificationCount>
+          <mat m="Identity" />
+          <pts>
+            <p>1,1,0</p>
+            <p>10,1,0</p>
+            <p>10,6,0</p>
+            <p>1,6,0</p>
+          </pts>
+        </pline>
+        <text id="512" p1="1.875,1.3125,0" p2="-0.125,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>22</ModificationCount>
+          <mat m="Identity" />1</text>
+        <text id="514" p1="2.875,1.3125,0" p2="0.875,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>8</ModificationCount>
+          <mat m="Identity" />2</text>
+        <text id="515" p1="3.8749999999,1.3125,0" p2="1.8749999999,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>9</ModificationCount>
+          <mat m="Identity" />3</text>
+        <text id="516" p1="4.8749999999,1.3125,0" p2="2.8749999999,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>11</ModificationCount>
+          <mat m="Identity" />4</text>
+        <text id="517" p1="5.8749999998,1.3125,0" p2="3.8749999998,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>9</ModificationCount>
+          <mat m="Identity" />5</text>
+        <text id="518" p1="6.8749999998,1.3125,0" p2="4.8749999998,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>15</ModificationCount>
+          <mat m="Identity" />6</text>
+        <text id="519" p1="7.8749999998,1.3125,0" p2="5.8749999998,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>12</ModificationCount>
+          <mat m="Identity" />7</text>
+        <text id="520" p1="8.8749999997,1.3125,0" p2="6.8749999997,-0.1875,0" Height="0.5" Font="Arial" align="bottom,left">
+          <ModificationCount>8</ModificationCount>
+          <mat m="Identity" />8</text>
+        <circle id="551" c="2.777777778,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="552" c="2.777777778,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="553" c="3.555555556,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="554" c="3.555555556,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="555" c="4.333333334,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="556" c="4.333333334,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="557" c="5.111111112,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="558" c="5.111111112,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="559" c="5.88888889,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="560" c="5.88888889,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="561" c="6.666666668,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="562" c="6.666666668,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="563" c="7.444444446,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="564" c="7.444444446,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="565" c="8.222222224,5,0" d="0.26">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="566" c="8.222222224,5.5,0" d="0.13">
+          <ModificationCount>4</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="567" c="9,5,0" d="0.26">
+          <ModificationCount>5</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+        <circle id="568" c="9,5.5,0" d="0.13">
+          <ModificationCount>5</ModificationCount>
+          <mat m="Identity" />
+        </circle>
+      </objects>
+    </layer>
+  </layers>
+  <MachiningOptions>
+    <Stock>
+      <PMin>0,0</PMin>
+      <PMax>0,0</PMax>
+      <Color>255,165,0</Color>
+    </Stock>
+    <ToolProfile>Unspecified</ToolProfile>
+  </MachiningOptions>
+  <parts>
+    <part Name="1 - 60Deg Engrave - TZ">
+      <machineops>
+        <profile>
+          <Style>engrave</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Roughing</RoughingFinishing>
+          <ToolDiameter state="Value">0.029</ToolDiameter>
+          <ToolNumber state="Value">8</ToolNumber>
+          <ToolProfile state="Default">VCutter</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Profile3</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>512</prim>
+            <prim>514</prim>
+            <prim>515</prim>
+            <prim>516</prim>
+            <prim>517</prim>
+            <prim>518</prim>
+            <prim>519</prim>
+            <prim>520</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.027</TargetDepth>
+          <DepthIncrement state="Default">0.1</DepthIncrement>
+          <FinalDepthIncrement state="Default">0</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+          <CutWidth state="Default">0</CutWidth>
+          <StepOver state="Default">0.4</StepOver>
+          <StepoverFeedrate state="Default">Plunge Feedrate</StepoverFeedrate>
+          <InsideOutside state="Default">Inside</InsideOutside>
+          <MillingDirection state="Default">Conventional</MillingDirection>
+          <CollisionDetection state="Default">True</CollisionDetection>
+          <CornerOvercut state="Default">False</CornerOvercut>
+          <LeadInMove state="Default" />
+          <LeadOutMove state="Default" />
+          <HoldingTabs state="Default">
+            <TabMethod>None</TabMethod>
+            <Width>0.1</Width>
+            <Height>0.1</Height>
+            <MinimumTabs>3</MinimumTabs>
+            <MaximumTabs>6</MaximumTabs>
+            <TabDistance>1.6</TabDistance>
+            <SizeThreshold>0.2</SizeThreshold>
+            <UseLeadIns>False</UseLeadIns>
+            <TabStyle>Triangle</TabStyle>
+          </HoldingTabs>
+          <SideProfile state="Default" />
+        </profile>
+        <engrave Enabled="false">
+          <Style>engrave</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Roughing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Value">8</ToolNumber>
+          <ToolProfile state="Default">VCutter</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Engrave1</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>512</prim>
+            <prim>514</prim>
+            <prim>515</prim>
+            <prim>516</prim>
+            <prim>517</prim>
+            <prim>518</prim>
+            <prim>519</prim>
+            <prim>520</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.03125</TargetDepth>
+          <DepthIncrement state="Default">0.1</DepthIncrement>
+          <FinalDepthIncrement state="Default">0</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+        </engrave>
+      </machineops>
+      <Stock>
+        <PMin>0,0</PMin>
+        <PMax>0,0</PMax>
+        <Color>255,165,0</Color>
+      </Stock>
+      <ToolLibrary>Default-in</ToolLibrary>
+      <ToolDiameter>0.25</ToolDiameter>
+      <ToolNumber>8</ToolNumber>
+      <ToolProfile>VCutter</ToolProfile>
+      <Nesting>
+        <BasePoint>0,0</BasePoint>
+        <NestMethod>None</NestMethod>
+      </Nesting>
+    </part>
+    <part Name="2 - 90Deg Engrave - TZ">
+      <machineops>
+        <engrave>
+          <Style>engrave</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Roughing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Value">6</ToolNumber>
+          <ToolProfile state="Default">VCutter</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Engrave2</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>511</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.125</TargetDepth>
+          <DepthIncrement state="Value">0.065</DepthIncrement>
+          <FinalDepthIncrement state="Value">0.01</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+        </engrave>
+      </machineops>
+      <Stock>
+        <PMin>0,0</PMin>
+        <PMax>0,0</PMax>
+        <Color>255,165,0</Color>
+      </Stock>
+      <ToolLibrary>Default-in</ToolLibrary>
+      <ToolDiameter>0.5</ToolDiameter>
+      <ToolNumber>6</ToolNumber>
+      <ToolProfile>VCutter</ToolProfile>
+      <Nesting>
+        <BasePoint>0,0</BasePoint>
+        <NestMethod>None</NestMethod>
+      </Nesting>
+    </part>
+    <part Name="3 - 1-8 Drill - TZ">
+      <machineops>
+        <drill>
+          <Style>drill-spiral</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Finishing</RoughingFinishing>
+          <ToolDiameter state="Default">0.125</ToolDiameter>
+          <ToolNumber state="Value">3</ToolNumber>
+          <ToolProfile state="Default">EndMill</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Drill1</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>3</prim>
+            <prim>552</prim>
+            <prim>554</prim>
+            <prim>556</prim>
+            <prim>558</prim>
+            <prim>560</prim>
+            <prim>562</prim>
+            <prim>564</prim>
+            <prim>566</prim>
+            <prim>568</prim>
+            <prim>32</prim>
+            <prim>36</prim>
+            <prim>39</prim>
+            <prim>41</prim>
+            <prim>44</prim>
+            <prim>47</prim>
+            <prim>50</prim>
+            <prim>53</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.5</TargetDepth>
+          <DepthIncrement state="Value">0.0625</DepthIncrement>
+          <DrillLeadOut state="Default">True</DrillLeadOut>
+          <SpiralFlatBase state="Default">True</SpiralFlatBase>
+          <LeadOutLength state="Default">0</LeadOutLength>
+          <DrillingMethod state="Default">SpiralMill_CW</DrillingMethod>
+          <PeckDistance state="Default">0.25</PeckDistance>
+          <RetractHeight state="Default">0.125</RetractHeight>
+          <Dwell state="Default">0</Dwell>
+          <CustomScript state="Default" />
+        </drill>
+      </machineops>
+      <Stock>
+        <PMin>0,0</PMin>
+        <PMax>0,0</PMax>
+        <Color>255,165,0</Color>
+      </Stock>
+      <ToolLibrary>Default-in</ToolLibrary>
+      <ToolDiameter>0.125</ToolDiameter>
+      <ToolNumber>3</ToolNumber>
+      <ToolProfile>Unspecified</ToolProfile>
+      <Nesting>
+        <BasePoint>0,0</BasePoint>
+        <NestMethod>None</NestMethod>
+      </Nesting>
+    </part>
+    <part Name="4 - 1-4 Drill - TZ1">
+      <machineops>
+        <pocket>
+          <Style>cutout</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Finishing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Default">4</ToolNumber>
+          <ToolProfile state="Default">EndMill</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Pocket1</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>27</prim>
+            <prim>28</prim>
+            <prim>29</prim>
+            <prim>510</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.625</TargetDepth>
+          <DepthIncrement state="Default">0.1</DepthIncrement>
+          <FinalDepthIncrement state="Value">0.01</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+          <StepOver state="Default">0.4</StepOver>
+          <StepoverFeedrate state="Default">Plunge Feedrate</StepoverFeedrate>
+          <MillingDirection state="Default">Conventional</MillingDirection>
+          <CollisionDetection state="Default">True</CollisionDetection>
+          <LeadInMove state="Default">
+            <LeadInType>Spiral</LeadInType>
+            <SpiralAngle>0</SpiralAngle>
+            <TangentRadius>0</TangentRadius>
+            <LeadInFeedrate>0</LeadInFeedrate>
+          </LeadInMove>
+          <LeadOutMove state="Default" />
+          <RegionFillStyle state="Default">InsideOutsideOffsets</RegionFillStyle>
+          <FinishStepover state="Value">0.005</FinishStepover>
+          <FinishStepoverAtTargetDepth state="Value">True</FinishStepoverAtTargetDepth>
+        </pocket>
+        <drill>
+          <Style>drill-spiral</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Finishing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Default">4</ToolNumber>
+          <ToolProfile state="Default">EndMill</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Drill1</Name>
+          <StockSurface state="Default">0</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Default">0.125</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>2</prim>
+            <prim>551</prim>
+            <prim>553</prim>
+            <prim>555</prim>
+            <prim>557</prim>
+            <prim>559</prim>
+            <prim>561</prim>
+            <prim>563</prim>
+            <prim>565</prim>
+            <prim>567</prim>
+            <prim>31</prim>
+            <prim>35</prim>
+            <prim>38</prim>
+            <prim>43</prim>
+            <prim>46</prim>
+            <prim>49</prim>
+            <prim>52</prim>
+            <prim>81</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.625</TargetDepth>
+          <DepthIncrement state="Default">0.1</DepthIncrement>
+          <DrillLeadOut state="Default">True</DrillLeadOut>
+          <SpiralFlatBase state="Default">True</SpiralFlatBase>
+          <LeadOutLength state="Default">0</LeadOutLength>
+          <DrillingMethod state="Default">SpiralMill_CW</DrillingMethod>
+          <PeckDistance state="Default">0.25</PeckDistance>
+          <RetractHeight state="Default">0.125</RetractHeight>
+          <Dwell state="Default">0</Dwell>
+          <CustomScript state="Default" />
+        </drill>
+      </machineops>
+      <Stock>
+        <PMin>0,0</PMin>
+        <PMax>0,0</PMax>
+        <Color>255,165,0</Color>
+      </Stock>
+      <ToolLibrary>Default-in</ToolLibrary>
+      <ToolDiameter>0.25</ToolDiameter>
+      <ToolNumber>4</ToolNumber>
+      <ToolProfile>Unspecified</ToolProfile>
+      <Nesting>
+        <BasePoint>0,0</BasePoint>
+        <NestMethod>None</NestMethod>
+      </Nesting>
+    </part>
+    <part Name="5 - 1-4 Cutout - BZ">
+      <machineops>
+        <profile>
+          <Style>cutout+tabs</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Finishing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Default">4</ToolNumber>
+          <ToolProfile state="Default">EndMill</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Profile1</Name>
+          <StockSurface state="Value">0.75</StockSurface>
+          <RoughingClearance state="Value">0.005</RoughingClearance>
+          <ClearancePlane state="Value">0.875</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>511</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.01</TargetDepth>
+          <DepthIncrement state="Default">0.1</DepthIncrement>
+          <FinalDepthIncrement state="Default">0</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+          <CutWidth state="Default">0</CutWidth>
+          <StepOver state="Default">0.4</StepOver>
+          <StepoverFeedrate state="Default">Plunge Feedrate</StepoverFeedrate>
+          <InsideOutside state="Default">Outside</InsideOutside>
+          <MillingDirection state="Default">Conventional</MillingDirection>
+          <CollisionDetection state="Default">True</CollisionDetection>
+          <CornerOvercut state="Default">False</CornerOvercut>
+          <LeadInMove state="Default">
+            <LeadInType>Spiral</LeadInType>
+            <SpiralAngle>0</SpiralAngle>
+            <TangentRadius>0</TangentRadius>
+            <LeadInFeedrate>0</LeadInFeedrate>
+          </LeadInMove>
+          <LeadOutMove state="Default" />
+          <HoldingTabs state="Default">
+            <TabMethod>Automatic</TabMethod>
+            <Width>0.125</Width>
+            <Height>0.125</Height>
+            <MinimumTabs>3</MinimumTabs>
+            <MaximumTabs>6</MaximumTabs>
+            <TabDistance>1.25</TabDistance>
+            <SizeThreshold>0.5</SizeThreshold>
+            <UseLeadIns>False</UseLeadIns>
+            <TabStyle>Square</TabStyle>
+          </HoldingTabs>
+          <Tabs>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.083333333333333356</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>-1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.25</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>-1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.41666666666666669</ParametricPoint>
+              <Normal>
+                <X>1</X>
+                <Y>-0</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.58333333333333337</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.75</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.91666666666666674</ParametricPoint>
+              <Normal>
+                <X>-1</X>
+                <Y>-0</Y>
+              </Normal>
+            </HoldingTab>
+          </Tabs>
+          <SideProfile state="Default" />
+        </profile>
+        <profile>
+          <Style>cutout+tabs</Style>
+          <WorkPlane state="Default">XY</WorkPlane>
+          <OptimisationMode state="Default">Experimental</OptimisationMode>
+          <RoughingFinishing state="Default">Finishing</RoughingFinishing>
+          <ToolDiameter state="Default">0.25</ToolDiameter>
+          <ToolNumber state="Default">4</ToolNumber>
+          <ToolProfile state="Default">EndMill</ToolProfile>
+          <PlungeFeedrate state="Default">10</PlungeFeedrate>
+          <CutFeedrate state="Default">55</CutFeedrate>
+          <MaxCrossoverDistance state="Default">0.7</MaxCrossoverDistance>
+          <StartPoint state="Default" />
+          <CustomMOPHeader state="Default" />
+          <CustomMOPFooter state="Default" />
+          <Name>Profile2</Name>
+          <StockSurface state="Value">0.75</StockSurface>
+          <RoughingClearance state="Default">0</RoughingClearance>
+          <ClearancePlane state="Value">0.875</ClearancePlane>
+          <SpindleDirection state="Default">CW</SpindleDirection>
+          <SpindleSpeed state="Default">16000</SpindleSpeed>
+          <SpindleRange state="Default">0</SpindleRange>
+          <VelocityMode state="Default">Undefined</VelocityMode>
+          <primitive>
+            <prim>511</prim>
+          </primitive>
+          <TargetDepth state="Value">-0.01</TargetDepth>
+          <DepthIncrement state="Value">0.8</DepthIncrement>
+          <FinalDepthIncrement state="Default">0</FinalDepthIncrement>
+          <CutOrdering state="Default">DepthFirst</CutOrdering>
+          <CutWidth state="Default">0</CutWidth>
+          <StepOver state="Default">0.4</StepOver>
+          <StepoverFeedrate state="Default">Plunge Feedrate</StepoverFeedrate>
+          <InsideOutside state="Default">Outside</InsideOutside>
+          <MillingDirection state="Default">Conventional</MillingDirection>
+          <CollisionDetection state="Default">True</CollisionDetection>
+          <CornerOvercut state="Default">False</CornerOvercut>
+          <LeadInMove state="Default">
+            <LeadInType>Spiral</LeadInType>
+            <SpiralAngle>0</SpiralAngle>
+            <TangentRadius>0</TangentRadius>
+            <LeadInFeedrate>0</LeadInFeedrate>
+          </LeadInMove>
+          <LeadOutMove state="Default" />
+          <HoldingTabs state="Default">
+            <TabMethod>Automatic</TabMethod>
+            <Width>0.125</Width>
+            <Height>0.125</Height>
+            <MinimumTabs>3</MinimumTabs>
+            <MaximumTabs>6</MaximumTabs>
+            <TabDistance>1.25</TabDistance>
+            <SizeThreshold>0.5</SizeThreshold>
+            <UseLeadIns>False</UseLeadIns>
+            <TabStyle>Square</TabStyle>
+          </HoldingTabs>
+          <Tabs>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.083333333333333356</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>-1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.25</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>-1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.41666666666666669</ParametricPoint>
+              <Normal>
+                <X>1</X>
+                <Y>-0</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.58333333333333337</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.75</ParametricPoint>
+              <Normal>
+                <X>0</X>
+                <Y>1</Y>
+              </Normal>
+            </HoldingTab>
+            <HoldingTab>
+              <NormalInverted>false</NormalInverted>
+              <ParentEntityID>511</ParentEntityID>
+              <ParametricPoint>0.91666666666666674</ParametricPoint>
+              <Normal>
+                <X>-1</X>
+                <Y>-0</Y>
+              </Normal>
+            </HoldingTab>
+          </Tabs>
+          <SideProfile state="Default" />
+        </profile>
+      </machineops>
+      <Stock>
+        <PMin>0,0</PMin>
+        <PMax>0,0</PMax>
+        <Color>255,165,0</Color>
+      </Stock>
+      <Style>cutout+tabs</Style>
+      <ToolLibrary>Default-in</ToolLibrary>
+      <ToolNumber>4</ToolNumber>
+      <ToolProfile>Unspecified</ToolProfile>
+      <Nesting>
+        <BasePoint>0,0</BasePoint>
+        <NestMethod>None</NestMethod>
+      </Nesting>
+    </part>
+  </parts>
+  <ActiveLayer>0</ActiveLayer>
+  <ActivePart>5 - 1-4 Cutout - BZ</ActivePart>
+</CADFile>
